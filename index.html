@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      .slide {
+        display: none;
+      }
+      .slide img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+      }
+      .slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Đảm bảo ảnh được căn chỉnh và không bị méo */
+      }
+
+      /* Đảm bảo #track và .slide cũng có chiều rộng 100% để ảnh hiển thị đúng */
+      #track,
+      .slide {
+        width: 100%;
+        height: 100%;
+      }
+      .slide.active {
+        display: block;
+      }
+      .nav-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(0, 0, 0, 0.5);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        z-index: 10;
+      }
+
+      .nav-arrow.left {
+        left: 10px;
+      }
+
+      .nav-arrow.right {
+        right: 10px;
+      }
+      .nav-dots-container {
+        text-align: center;
+        padding: 10px 0;
+      }
+
+      .nav-dot {
+        height: 15px;
+        width: 15px;
+        margin: 0 2px;
+        background-color: #bbb;
+        border-radius: 50%;
+        display: inline-block;
+        cursor: pointer;
+        border: none;
+      }
+
+      .nav-dot.active {
+        background-color: #717171;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="my-slideshow"
+      class="w-[100%] h-[50vh] bg-black relative items-center"
+    >
+      <div
+        id="track"
+        class="w-[100%] h-[100%] bg-violet-500 flex justify-center relative mx-auto"
+      >
+        <!-- Slide 1 -->
+        <div class="slide">
+          <img
+            class="img1"
+            src="https://fastly.picsum.photos/id/228/1600/600.jpg?hmac=yg3dZk84LTRqIFu0Z3KbMmCo5zHHPzCDJJ573Z-Verc"
+            alt=""
+          />
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide">
+          <img
+            class="img1"
+            src="https://fastly.picsum.photos/id/99/1600/600.jpg?hmac=VFNfPPDUPdwcPj41aXRHECEpKroxwF1ZgS1Ls-irDdc"
+            alt=""
+          />
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide">
+          <img
+            class="img1"
+            src="https://fastly.picsum.photos/id/4/1600/600.jpg?hmac=SMaeEhawpANPqDEp_P8GSYOiyCwqhWrBLPtv63p3Wq0"
+            alt=""
+          />
+        </div>
+        <div class="slide">
+          <img
+            class="img1"
+            src="https://fastly.picsum.photos/id/353/1600/600.jpg?hmac=mKR1pL4I2KpiebLTcFf3z4ANY9c2BMyL8Fju3g2UPuI"
+            alt=""
+          />
+        </div>
+        <div class="slide">
+          <img
+            class="img1"
+            src="https://fastly.picsum.photos/id/678/1600/600.jpg?hmac=bvqfGzmOg-DWJIhbJCmc2IW4efE4z1x5CmmJegaF05A"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+    <script src="bt.js"></script>
+  </body>
+</html>
